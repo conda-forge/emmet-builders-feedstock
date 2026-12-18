@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: emmet-builders
-  version: "0.88.3"
+  version: "0.88.4"
   python_min: "3.12"
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: 0dda39587a082bbbfb5d8f6158952da0714ed628b573de5fabe8a390a9b05139
+  sha256: 011fcbe143d75bd56067fb035e104498eb99edd7c430d3ec2ba6834ef44d81c4
 
 build:
   number: 0
